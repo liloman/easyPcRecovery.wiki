@@ -1,6 +1,3 @@
-This software can be installed in different destinations. 
-
-It can be installed on a HD, pendrive o even a CD. 
 
 
 ## INSTALL ON HD
