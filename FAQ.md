@@ -30,3 +30,30 @@ Execute UNINSTALL.cmd
 ### How many backups can I make?
 
 As many as you want as long as you have free space on the drive/partition backup. Each backup takes less than half of used space of the source disk cause it uses compression
+
+### I want to recover my old mbr. What should I do?
+
+I have taken it seriously so you have at least 3 backups in place:  
+
+* %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-install.bin  (with mbrfix)  
+* %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-install-grub.bin  (with grub)   
+* Your second sector on your hard disk (grub)  
+
+You can restore you original MBR:
+
+**If you used gparted** to make the partition with my software:  
+You have even 2 more MBR backups:  
+
+*%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted.bin  (with mbrfix)  
+*%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted-grub.bin  (with grub)   
+
+You can try **ONE** OF THESE in this order, to get your original boot menu back: 
+1. easyPcRecovery\mbrfix\mbrfix.exe /drive 0 restorembr %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted.bin                                                   
+2. easyPcRecovery\clonezilla\grubinst.exe --restore=%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted-grub.bin (hd0)
+
+**Otherwise:**  
+*easyPcRecovery\mbrfix\mbrfix.exe /drive 0 restorembr %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-install.bin  
+
+**Anyway you can use grub to restore it ** 
+*easyPcRecovery\clonezilla\grubinst.exe --restore-prevmbr (hd0)
+
