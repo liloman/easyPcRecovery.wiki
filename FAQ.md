@@ -41,19 +41,27 @@ I have taken it seriously so you have at least 3 backups in place:
 
 You can restore you original MBR:
 
-**If you used gparted** to make the partition with my software:  
+**If you used gparted to make the partition with my software:**    
 You have even 2 more MBR backups:  
 
 *%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted.bin  (with mbrfix)  
 *%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted-grub.bin  (with grub)   
 
-You can try **ONE** OF THESE in this order, to get your original boot menu back: 
-1. easyPcRecovery\mbrfix\mbrfix.exe /drive 0 restorembr %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted.bin                                                   
-2. easyPcRecovery\clonezilla\grubinst.exe --restore=%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted-grub.bin (hd0)
+You can try ONE OF THESE in this order, to get your original boot menu back: 
+```batch
+easyPcRecovery\mbrfix\mbrfix.exe /drive 0 restorembr %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted.bin                                                   
+```
+or 
+```batch
+easyPcRecovery\clonezilla\grubinst.exe --restore=%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted-grub.bin (hd0)
+```
 
-**Otherwise:**  
-*easyPcRecovery\mbrfix\mbrfix.exe /drive 0 restorembr %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-install.bin  
-
-**Anyway you can use grub to restore it ** 
-*easyPcRecovery\clonezilla\grubinst.exe --restore-prevmbr (hd0)
+**If you had a previous disk/partition for backups:** 
+```batch
+easyPcRecovery\mbrfix\mbrfix.exe /drive 0 restorembr %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-install.bin  
+```
+**Anyway you can use grub to restore it:** 
+```batch
+easyPcRecovery\clonezilla\grubinst.exe --restore-prevmbr (hd0)
+```
 
