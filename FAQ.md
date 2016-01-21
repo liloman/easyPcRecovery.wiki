@@ -26,3 +26,7 @@ Absolutely!, just open the .lst one and change whatever you want and automagical
 ### I don't want it anymore. How can I uninstall it?
 
 Execute UNINSTALL.cmd
+
+### How many backups can I make?
+
+As many as you want as long as you have free space on the drive/partition backup. Each backup takes less than half of used space of the source disk cause it uses compression
