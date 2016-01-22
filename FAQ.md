@@ -41,7 +41,7 @@ I have taken it seriously so you have at least 3 backups in place:
 
 You can restore you original MBR:
 
-**If you used gparted to make the partition with my software:**    
+**1 - If you used gparted to make the partition with my software:**    
 You have even 2 more MBR backups:  
 
 *%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted.bin  (with mbrfix)  
@@ -56,11 +56,11 @@ or
 easyPcRecovery\clonezilla\grubinst.exe --restore=%systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-gparted-grub.bin (hd0)
 ```
 
-**If you had a previous disk/partition for backups:** 
+**2 - If you had a previous disk/partition for backups:** 
 ```batch
 easyPcRecovery\mbrfix\mbrfix.exe /drive 0 restorembr %systemdrive%\easyPcRecovery\mbrbackups\mbr-pre-install.bin  
 ```
-**Anyway you can use grub to restore it:** 
+**3 - Anyway, you always can use grub to restore it:** 
 ```batch
 easyPcRecovery\clonezilla\grubinst.exe --restore-prevmbr (hd0)
 ```
