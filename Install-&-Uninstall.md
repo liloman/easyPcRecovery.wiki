@@ -2,7 +2,7 @@
 
 ## INSTALL ON HD
 
-1. Execute INSTALL.cmd
+1. Execute INSTALL.cmd and choose option 1
 2. If not enough space in any partition/drive it will install a boot menu, with GParted in it to create the partition, to save the backups with enough space to them (they take less than half of used space of the source disk cause it uses compression).  
 If you want to make the partition/drive hidden for Windows use Gparted to set the flag "hidden" on it.
 3. Reboot, pressing F4 while booting and check out the new menu options
@@ -12,7 +12,11 @@ If you want to make the partition/drive hidden for Windows use Gparted to set th
 Testing...
 
 ## INSTALL ON CD
-Testing...
+1. Execute INSTALL.cmd and choose option 3
+2. Burn the local ISO into a CD
+3. Insert the CD and boot the PC with it in
+4. Make/restore backups or create partitions without installation
+
 
 #UNINSTALL
 1. Execute UNINSTALL.cmd and choose in you want to delete all the backups
