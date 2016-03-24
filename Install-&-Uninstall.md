@@ -9,7 +9,10 @@ If you want to make the partition/drive hidden for Windows use Gparted to set th
 4. Take a new fresh backup of your windows partition/drive
 
 ## INSTALL ON Pendrive
-Testing...
+1. Execute INSTALL.cmd and choose option 2
+2. Create the file easyPcRecovery/easyPcRecovery.txt on your destiny backup drive
+3. Insert the pendrive and boot the PC with it in
+4. Make/restore backups or create partitions without installation
 
 ## INSTALL ON CD
 1. Execute INSTALL.cmd and choose option 3
@@ -17,7 +20,6 @@ Testing...
 3. Insert the CD and boot the PC with it in
 4. Make/restore backups or create partitions without installation
 
-
-#UNINSTALL
-1. Execute UNINSTALL.cmd and choose in you want to delete all the backups
+#UNINSTALL FROM HD
+1. Execute UNINSTALL.cmd and choose if you want to delete all the backups
 2. Delete UNINSTALL.cmd
